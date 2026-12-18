@@ -1,0 +1,78 @@
+{
+    "threshold": 60,
+    "summary": {
+        "mean": 66.42,
+        "min": 29.0,
+        "max": 94.0,
+        "count_per_branch": {
+            "CSE": 4,
+            "ECE": 3,
+            "ME": 3,
+            "CE": 2
+        },
+        "avg_per_branch": {
+            "CSE": 75.75,
+            "ECE": 62.33,
+            "ME": 70.33,
+            "CE": 48.0
+        }
+    },
+    "records": [
+        {
+            "ID": 101,
+            "Name": "Aarav Mehta",
+            "Branch": "CSE",
+            "Score": 88.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 102,
+            "Name": "Diya Sharma",
+            "Branch": "ECE",
+            "Score": 72.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 104,
+            "Name": "Isha Verma",
+            "Branch": "ME",
+            "Score": 91.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 106,
+            "Name": "Sneha Iyer",
+            "Branch": "CE",
+            "Score": 67.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 108,
+            "Name": "Anaya Gupta",
+            "Branch": "CSE",
+            "Score": 94.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 110,
+            "Name": "Tanvi Joshi",
+            "Branch": "ECE",
+            "Score": 80.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 111,
+            "Name": "Yash Kumar",
+            "Branch": "ME",
+            "Score": 62.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 112,
+            "Name": "Pooja Nair",
+            "Branch": "CSE",
+            "Score": 76.0,
+            "Status": "Pass"
+        }
+    ]
+}
